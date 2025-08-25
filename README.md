@@ -2,6 +2,11 @@
 
 This project uses the YOLOv5 model to perform object detection on a given video file (`dATA.mp4`). It processes the video frame by frame, identifies objects, draws bounding boxes around them, and saves the result as a new video file.
 
+<img width="478" height="850" alt="Screenshot from object_detection_output mp4 - 1" src="https://github.com/user-attachments/assets/a0c86580-5587-495d-8f66-aadb495a21af" />
+
+<img width="478" height="850" alt="Screenshot from object_detection_output mp4" src="https://github.com/user-attachments/assets/2bd85ad9-f57a-4c90-b744-4d6a2a670da7" />
+
+
 ## Project Structure
 
 ```
